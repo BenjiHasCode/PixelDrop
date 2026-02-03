@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -15,47 +16,33 @@
             padding-top: 0px;
             position: absolute;
         }
-        
-
     </style>
     <title>PixelDrop</title>
 </head>
+
 <body>
     <div id="controls">
         <!-- Materials -->
         <select id="material">
-            <option value="sand">Sand</option>
-            <option value="water">Water</option>
-            <option value="fire">Fire</option>
-            <option value="smoke">Smoke</option>
-            <option value="wood">Wood</option>
-            <option value="acid">Acid</option> <!-- TODO IMPLEMENT LATER -->
-            <option value="remove">Remove</option>
+            <option value="1">Sand</option>
+            <option value="2">Water</option>
+            <option value="3">Wood</option>
+            <option value="4">Smoke</option>
+            <option value="0">Remove</option>
         </select>
         <!-- Radius -->
-        <input type="range" id="radius" min="2" max="100" value="25" step="1">
+        <input type="range" id="radius" min="2" max="100" value="10" step="1">
     </div>
 
     <canvas id="canvas"></canvas>
 
-
-    
-    <!-- Import world -->
-    <script src="model/world.js"></script>
-    <!-- Import pixel files -->
-    <script src="model/pixel.js"></script>
-    <script src="model/sand.js"></script>
-    <script src="model/water.js"></script>
-    <script src="model/wood.js"></script>
-    <script src="model/fire.js"></script>
-    <script src="model/smoke.js"></script>
-    <script src="model/acid.js"></script>
-    <!-- Import "game" file -->
+    <script src="canvas.js"></script>
+    <script src="mouse.js"></script>
+    <script src="direction.js"></script>
+    <script src="type.js"></script>
+    <script src="status.js"></script>
+    <script src="world.js"></script>
     <script src="pixelDrop.js"></script>
-    <!-- Import util functions -->
-    <script src="util/distance.js"></script>
-    <script src="util/point_util.js"></script>
-    <script src="util/random.js"></script>
-    <script src="util/mouse.js"></script>
 </body>
+
 </html>
